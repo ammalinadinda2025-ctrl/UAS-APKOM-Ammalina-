@@ -695,7 +695,7 @@ Error in:
                                                      ^
 >$integrate(ds(x),x,0,2*pi) //panjang (keliling) kurva
  %image% EMT TUGAS 9-10 (1)-093.png
-% // latex: \int_{0}^{2\,\pi}{{\it ds}\left(x\right)\;dx}
+% // latex: \int_{0}^{2\,\pi}{\it ds}\left(x\right)\;dx}
 % Maxima gagal melakukan perhitungan eksak integral tersebut.
 % 
 % Berikut kita hitung integralnya secara umerik dengan perintah EMT.
